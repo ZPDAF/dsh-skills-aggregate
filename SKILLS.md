@@ -3,9 +3,9 @@
 Auto-generated catalogue of the skills published by this repository. Do not edit
 by hand — `scripts/build.mjs` rewrites it on every build.
 
-- Generated: `2026-11-30T13:28:12.502Z`
+- Generated: `2026-12-07T13:11:19.526Z`
 - Skills: **72** (panel limit 500)
-- Payload: **17.83 MiB** / 32 MiB panel cap
+- Payload: **19.64 MiB** / 32 MiB panel cap
 
 ## Add it to DSH
 
@@ -98,22 +98,22 @@ Settings → Skills → Skill repositories → Add repository
 | `brand-guidelines` | 将 Anthropic 官方品牌颜色和字体应用于任何可能需要 Anthropic 视觉风格的作品。适用于品牌颜色或样式指南、视觉格式化或公司设计标准的场景。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/brand-guidelines) |
 | `canvas-design` | 使用设计哲学创作精美的 .png 和 .pdf 格式视觉艺术作品。当用户要求创作海报、艺术品、设计作品或其他静态作品时，应使用此技能。创作原创视觉设计，切勿复制现有艺术家的作品以避免版权侵权。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/canvas-design) |
 | `doc-coauthoring` | 引导用户通过结构化的工作流程来协作撰写文档。当用户想要撰写文档、提案、技术规格说明、决策文档或类似的结构化内容时使用。这个工作流程帮助用户高效地传递上下文信息、通过迭代优化内容，并验证文档对读者是否有效。当用户提到撰写文档、创建提案、起草规格说明或类似的文档任务时触发。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/doc-coauthoring) |
-| `docx` | 全面的文档创建、编辑和分析功能，支持修订追踪、批注、格式保留和文本提取。当 Claude 需要处理专业文档（.docx 文件）时使用：(1) 创建新文档，(2) 修改或编辑内容，(3) 处理修订追踪，(4) 添加批注，或其他任何文档任务 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/docx) |
-| `frontend-design` | 创建独特的、生产级别的高质量前端界面。当用户要求构建网页组件、页面、作品、海报或应用程序时使用此技能（例如网站、落地页、仪表盘、React 组件、HTML/CSS 布局，或对任何网页 UI 进行样式美化）。生成富有创意、精致的代码和 UI 设计，避免千篇一律的 AI 审美。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/frontend-design) |
+| `docx` | 在用户需要创建、读取、编辑或处理 Word 文档（.docx）或模板（.dotx）时使用。触发情形包括提到 Word、.docx 或 .dotx，要求交付带目录、标题、页码或信头的正式文档，以及提取或重排内容、插入或替换图片、查找替换、编辑修订或批注。用户要求交付 Word 版报 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/docx) |
+| `frontend-design` | 为新建界面或改版提供有明确视觉取舍的设计指导，帮助确定美术方向、排版和适合项目本身的表现方式。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/frontend-design) |
 | `internal-comms` | 一套帮助我撰写各类内部沟通文档的资源，使用公司偏好的格式。当被要求撰写任何形式的内部沟通文档（状态报告、领导层更新、3P 更新、公司简报、常见问题解答、事件报告、项目更新等）时，Claude 应使用此技能。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/internal-comms) |
-| `mcp-builder` | 构建高质量 MCP（模型上下文协议）服务器的指南，使 LLM 能够通过精心设计的工具与外部服务交互。在使用 Python (FastMCP) 或 Node/TypeScript (MCP SDK) 构建 MCP 服务器以集成外部 API 或服务时使用。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/mcp-builder) |
-| `pdf` | 全面的 PDF 操作工具包，用于提取文本和表格、创建新 PDF、合并/拆分文档以及处理表单。当 Claude 需要填写 PDF 表单或以编程方式大规模处理、生成或分析 PDF 文档时使用。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/pdf) |
-| `pptx` | 演示文稿创建、编辑和分析。当 Claude 需要处理演示文稿（.pptx 文件）时使用，包括：(1) 创建新演示文稿，(2) 修改或编辑内容，(3) 处理版式，(4) 添加批注或演讲者备注，或其他任何演示文稿任务 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/pptx) |
-| `skill-creator` | 创建高效技能的指南。当用户想要创建新技能（或更新现有技能）以扩展 Claude 的能力，包括专业知识、工作流程或工具集成时，应使用此技能。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/skill-creator) |
+| `mcp-builder` | 指导开发优质 MCP（Model Context Protocol）服务器，通过设计得当的工具让 LLM 与外部服务交互。需要在 Python（FastMCP）或 Node.js／TypeScript（MCP SDK）中接入外部 API 或服务时使用。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/mcp-builder) |
+| `pdf` | 用户提及 .pdf 文件或需要生成、处理 PDF 时使用。适用于阅读和提取文本或表格、合并和拆分文件、旋转页面、添加水印、创建 PDF、填写表单、加密或解密、导出图片，以及用 OCR 将扫描件转换为可搜索的文档。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/pdf) |
+| `pptx` | 凡涉及 .pptx 或 .potx 文件均使用本技能，无论文件用作输入还是输出。适用于制作幻灯片、路演稿和演示文稿，读取或提取内容，编辑、合并、拆分文件，以及使用模板、版式、演讲者备注和批注。即使提取的内容随后用于邮件或摘要，仍应使用本技能。用户提及 deck、slides、pr | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/pptx) |
+| `skill-creator` | 创建新技能、改进已有技能并评估表现。适用于起草、编辑和优化 Skill，运行 eval，比较不同配置的成绩及方差，以及调整 description 以提高触发准确率。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/skill-creator) |
 | `slack-gif-creator` | 用于创建针对 Slack 优化的动画 GIF 的知识和工具集。提供约束条件、验证工具和动画概念。当用户请求为 Slack 创建动画 GIF 时使用，例如"为 Slack 制作一个 X 做 Y 的 GIF"。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/slack-gif-creator) |
 | `theme-factory` | 用于为作品应用主题样式的工具包。这些作品可以是幻灯片、文档、报告、HTML 落地页等。提供 10 个预设主题，包含颜色/字体配置，可应用于任何已创建的作品，也可以即时生成新主题。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/theme-factory) |
 | `web-artifacts-builder` | 用于使用现代前端 Web 技术（React、Tailwind CSS、shadcn/ui）创建复杂的、多组件的 claude.ai HTML artifact 的工具套件。适用于需要状态管理、路由或 shadcn/ui 组件的复杂 artifact - 不适用于简单的单文件 HT | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/web-artifacts-builder) |
 | `webapp-testing` | 使用 Playwright 与本地 Web 应用程序交互及进行测试的工具包。支持验证前端功能、调试 UI 行为、捕获浏览器截图以及查看浏览器日志。 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/webapp-testing) |
-| `xlsx` | 全面的电子表格创建、编辑和分析功能，支持公式、格式化、数据分析和可视化。当 Claude 需要处理电子表格（.xlsx、.xlsm、.csv、.tsv 等）时使用，包括：(1) 创建带有公式和格式的新电子表格，(2) 读取或分析数据，(3) 修改现有电子表格同时保留公式，(4)  | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/xlsx) |
+| `xlsx` | 当电子表格是主要输入或交付物时使用。适用于打开、读取、编辑或修复 .xlsx、.xlsm、.xltx、.csv 或 .tsv 文件，例如增列、写公式、调整格式、制作图表或清洗杂乱数据，也适用于新建表格及转换表格文件格式。用户提到文件名或路径并要求处理或生成该文件时应启用。整理错行 | [LeastBit/Anthropics_skills_zh-CN](https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/xlsx) |
 
 ## Skipped
 
-110 entries skipped (limits, duplicates, invalid frontmatter). See `index.json`.
+113 entries skipped (limits, duplicates, invalid frontmatter). See `index.json`.
 
 ---
 

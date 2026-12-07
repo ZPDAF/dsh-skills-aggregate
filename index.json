@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T13:28:12.502Z",
+  "generatedAt": "2026-12-07T13:11:19.526Z",
   "budgetBytes": 27262976,
-  "usedBytes": 18698196,
+  "usedBytes": 20590365,
   "skills": [
     {
       "name": "academy-guide",
@@ -43,52 +43,72 @@
         },
         {
           "path": "SKILL.md",
-          "size": 105146,
-          "sha256": "40537cca17c4aa86e4ce83ced39efcbfb1204905e3cf4c4ff98f2eab011e4b7f"
+          "size": 114980,
+          "sha256": "d5907e45353aa67e513b800cc7c68a7f869e254f3a3bbd94e295b459e4fd9118"
         },
         {
           "path": "csharp/claude-api/README.md",
-          "size": 18933,
+          "size": 19712,
           "sha256": null
         },
         {
           "path": "csharp/claude-api/batches.md",
-          "size": 413,
+          "size": 1413,
+          "sha256": null
+        },
+        {
+          "path": "csharp/claude-api/content-and-headers.md",
+          "size": 6873,
           "sha256": null
         },
         {
           "path": "csharp/claude-api/files-api.md",
-          "size": 900,
+          "size": 2877,
+          "sha256": null
+        },
+        {
+          "path": "csharp/claude-api/opentelemetry.md",
+          "size": 2537,
           "sha256": null
         },
         {
           "path": "csharp/claude-api/streaming.md",
-          "size": 787,
+          "size": 784,
           "sha256": null
         },
         {
           "path": "csharp/claude-api/tool-use.md",
-          "size": 7623,
+          "size": 17111,
           "sha256": null
         },
         {
           "path": "curl/examples.md",
-          "size": 9714,
+          "size": 9765,
           "sha256": null
         },
         {
           "path": "curl/managed-agents.md",
-          "size": 10788,
+          "size": 11008,
           "sha256": null
         },
         {
           "path": "go/claude-api/README.md",
-          "size": 8477,
+          "size": 10723,
+          "sha256": null
+        },
+        {
+          "path": "go/claude-api/batches.md",
+          "size": 3907,
           "sha256": null
         },
         {
           "path": "go/claude-api/files-api.md",
-          "size": 936,
+          "size": 1915,
+          "sha256": null
+        },
+        {
+          "path": "go/claude-api/opentelemetry.md",
+          "size": 2129,
           "sha256": null
         },
         {
@@ -98,22 +118,32 @@
         },
         {
           "path": "go/claude-api/tool-use.md",
-          "size": 10018,
+          "size": 19087,
           "sha256": null
         },
         {
           "path": "go/managed-agents/README.md",
-          "size": 22460,
+          "size": 20805,
           "sha256": null
         },
         {
           "path": "java/claude-api/README.md",
-          "size": 11946,
+          "size": 13975,
+          "sha256": null
+        },
+        {
+          "path": "java/claude-api/batches.md",
+          "size": 3564,
           "sha256": null
         },
         {
           "path": "java/claude-api/files-api.md",
-          "size": 1198,
+          "size": 2144,
+          "sha256": null
+        },
+        {
+          "path": "java/claude-api/opentelemetry.md",
+          "size": 2692,
           "sha256": null
         },
         {
@@ -123,102 +153,122 @@
         },
         {
           "path": "java/claude-api/tool-use.md",
-          "size": 11134,
+          "size": 18214,
           "sha256": null
         },
         {
           "path": "java/managed-agents/README.md",
-          "size": 20465,
+          "size": 19530,
           "sha256": null
         },
         {
           "path": "php/claude-api/README.md",
-          "size": 6554,
+          "size": 7080,
           "sha256": null
         },
         {
           "path": "php/claude-api/batches.md",
-          "size": 447,
+          "size": 1035,
+          "sha256": null
+        },
+        {
+          "path": "php/claude-api/client-options.md",
+          "size": 3245,
           "sha256": null
         },
         {
           "path": "php/claude-api/files-api.md",
-          "size": 476,
+          "size": 1823,
+          "sha256": null
+        },
+        {
+          "path": "php/claude-api/opentelemetry.md",
+          "size": 2666,
           "sha256": null
         },
         {
           "path": "php/claude-api/streaming.md",
-          "size": 682,
+          "size": 2403,
           "sha256": null
         },
         {
           "path": "php/claude-api/tool-use.md",
-          "size": 9722,
+          "size": 12895,
           "sha256": null
         },
         {
           "path": "php/managed-agents/README.md",
-          "size": 16555,
+          "size": 16495,
           "sha256": null
         },
         {
           "path": "python/claude-api/README.md",
-          "size": 20623,
+          "size": 19697,
           "sha256": null
         },
         {
           "path": "python/claude-api/batches.md",
-          "size": 5723,
+          "size": 5847,
           "sha256": null
         },
         {
           "path": "python/claude-api/files-api.md",
-          "size": 4499,
+          "size": 5378,
+          "sha256": null
+        },
+        {
+          "path": "python/claude-api/opentelemetry.md",
+          "size": 2683,
           "sha256": null
         },
         {
           "path": "python/claude-api/sdk-upgrade.md",
-          "size": 28760,
+          "size": 29391,
           "sha256": null
         },
         {
           "path": "python/claude-api/streaming.md",
-          "size": 11940,
+          "size": 12263,
           "sha256": null
         },
         {
           "path": "python/claude-api/tool-use.md",
-          "size": 21411,
+          "size": 21575,
           "sha256": null
         },
         {
           "path": "python/managed-agents/README.md",
-          "size": 14823,
+          "size": 15004,
           "sha256": null
         },
         {
           "path": "ruby/claude-api/README.md",
-          "size": 4843,
+          "size": 4983,
+          "sha256": null
+        },
+        {
+          "path": "ruby/claude-api/opentelemetry.md",
+          "size": 1832,
           "sha256": null
         },
         {
           "path": "ruby/claude-api/streaming.md",
-          "size": 235,
+          "size": 1107,
           "sha256": null
         },
         {
           "path": "ruby/claude-api/tool-use.md",
-          "size": 2688,
+          "size": 4466,
           "sha256": null
         },
         {
           "path": "ruby/managed-agents/README.md",
-          "size": 12201,
+          "size": 12306,
           "sha256": null
         },
         {
           "path": "shared/admin-api.md",
-          "size": 11606,
+          "size": 23176,
           "sha256": null
         },
         {
@@ -228,97 +278,137 @@
         },
         {
           "path": "shared/anthropic-cli.md",
-          "size": 23999,
+          "size": 26184,
+          "sha256": null
+        },
+        {
+          "path": "shared/api-version-migration.md",
+          "size": 36759,
           "sha256": null
         },
         {
           "path": "shared/claude-platform-on-aws.md",
-          "size": 4420,
+          "size": 5069,
           "sha256": null
         },
         {
           "path": "shared/cost-optimization.md",
-          "size": 58448,
+          "size": 61373,
           "sha256": null
         },
         {
           "path": "shared/error-codes.md",
-          "size": 20796,
+          "size": 22627,
+          "sha256": null
+        },
+        {
+          "path": "shared/google-cloud-anthropic-managed.md",
+          "size": 9534,
+          "sha256": null
+        },
+        {
+          "path": "shared/harness-audit.md",
+          "size": 76484,
+          "sha256": null
+        },
+        {
+          "path": "shared/latency-optimization.md",
+          "size": 35595,
+          "sha256": null
+        },
+        {
+          "path": "shared/latency-optimization/latency_probe.py",
+          "size": 61961,
+          "sha256": null
+        },
+        {
+          "path": "shared/latency-optimization/levers.md",
+          "size": 25510,
+          "sha256": null
+        },
+        {
+          "path": "shared/latency-optimization/measuring.md",
+          "size": 20732,
+          "sha256": null
+        },
+        {
+          "path": "shared/latency-optimization/search.md",
+          "size": 16898,
           "sha256": null
         },
         {
           "path": "shared/live-sources.md",
-          "size": 17732,
+          "size": 25272,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-api-reference.md",
-          "size": 35296,
+          "size": 35451,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-client-patterns.md",
-          "size": 12095,
+          "size": 12320,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-core.md",
-          "size": 33515,
+          "size": 33774,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-environments.md",
-          "size": 14234,
+          "size": 14387,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-events.md",
-          "size": 26015,
+          "size": 26071,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-memory.md",
-          "size": 11362,
+          "size": 11610,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-multiagent.md",
-          "size": 66616,
+          "size": 75277,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-onboarding-from-quickstart.md",
-          "size": 19798,
+          "size": 19835,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-onboarding-from-url.md",
-          "size": 32707,
+          "size": 37391,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-onboarding.md",
-          "size": 16787,
+          "size": 17188,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-outcomes.md",
-          "size": 8960,
+          "size": 8957,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-overview.md",
-          "size": 14571,
+          "size": 14924,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-quickstarts/bug-hunter.md",
-          "size": 8096,
+          "size": 8132,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-quickstarts/contract-tracker.md",
-          "size": 1806,
+          "size": 1917,
           "sha256": null
         },
         {
@@ -332,38 +422,33 @@
           "sha256": null
         },
         {
-          "path": "shared/managed-agents-quickstarts/explainer-video-maker.md",
-          "size": 4886,
-          "sha256": null
-        },
-        {
           "path": "shared/managed-agents-quickstarts/field-monitor.md",
           "size": 2105,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-quickstarts/incident-commander.md",
-          "size": 1723,
-          "sha256": null
-        },
-        {
-          "path": "shared/managed-agents-quickstarts/performance-tuner.md",
-          "size": 11394,
+          "size": 1831,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-quickstarts/sprint-retro-facilitator.md",
-          "size": 2091,
+          "size": 2199,
+          "sha256": null
+        },
+        {
+          "path": "shared/managed-agents-quickstarts/stock-watchlist-scanner.md",
+          "size": 5447,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-quickstarts/structured-extractor.md",
-          "size": 1541,
+          "size": 1649,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-quickstarts/support-agent.md",
-          "size": 1481,
+          "size": 1589,
           "sha256": null
         },
         {
@@ -372,73 +457,83 @@
           "sha256": null
         },
         {
-          "path": "shared/managed-agents-quickstarts/watchlist-scanner.md",
-          "size": 5642,
+          "path": "shared/managed-agents-quickstarts/video-explainer-maker.md",
+          "size": 4736,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-scheduled-deployments.md",
-          "size": 9561,
+          "size": 10112,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-self-hosted-sandboxes.md",
-          "size": 27926,
+          "size": 29642,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-tools.md",
-          "size": 37869,
+          "size": 39063,
           "sha256": null
         },
         {
           "path": "shared/managed-agents-webhooks.md",
-          "size": 11321,
+          "size": 11336,
+          "sha256": null
+        },
+        {
+          "path": "shared/message-threads.md",
+          "size": 17895,
           "sha256": null
         },
         {
           "path": "shared/model-migration.md",
-          "size": 346255,
+          "size": 399220,
           "sha256": null
         },
         {
           "path": "shared/models.md",
-          "size": 17502,
+          "size": 20526,
+          "sha256": null
+        },
+        {
+          "path": "shared/opentelemetry.md",
+          "size": 56083,
           "sha256": null
         },
         {
           "path": "shared/platform-availability.md",
-          "size": 7415,
+          "size": 13877,
           "sha256": null
         },
         {
           "path": "shared/preserved-thinking-migration.md",
-          "size": 64049,
+          "size": 64209,
           "sha256": null
         },
         {
           "path": "shared/preserved-thinking-migration/causes.md",
-          "size": 39705,
+          "size": 48939,
           "sha256": null
         },
         {
           "path": "shared/preserved-thinking-migration/drop_block_probe.py",
-          "size": 66582,
+          "size": 73802,
           "sha256": null
         },
         {
           "path": "shared/preserved-thinking-migration/prefix_diff.py",
-          "size": 94008,
+          "size": 93951,
           "sha256": null
         },
         {
           "path": "shared/prompt-audit.md",
-          "size": 49344,
+          "size": 96188,
           "sha256": null
         },
         {
           "path": "shared/prompt-caching.md",
-          "size": 33116,
+          "size": 34008,
           "sha256": null
         },
         {
@@ -448,41 +543,51 @@
         },
         {
           "path": "shared/tool-use-concepts.md",
-          "size": 44359,
+          "size": 53493,
+          "sha256": null
+        },
+        {
+          "path": "shared/vision-coordinates.md",
+          "size": 3541,
           "sha256": null
         },
         {
           "path": "typescript/claude-api/README.md",
-          "size": 15833,
+          "size": 16041,
           "sha256": null
         },
         {
           "path": "typescript/claude-api/batches.md",
-          "size": 2594,
+          "size": 2886,
           "sha256": null
         },
         {
           "path": "typescript/claude-api/files-api.md",
-          "size": 2384,
+          "size": 3475,
+          "sha256": null
+        },
+        {
+          "path": "typescript/claude-api/opentelemetry.md",
+          "size": 2454,
           "sha256": null
         },
         {
           "path": "typescript/claude-api/streaming.md",
-          "size": 9514,
+          "size": 9937,
           "sha256": null
         },
         {
           "path": "typescript/claude-api/tool-use.md",
-          "size": 24295,
+          "size": 25256,
           "sha256": null
         },
         {
           "path": "typescript/managed-agents/README.md",
-          "size": 14013,
+          "size": 14089,
           "sha256": null
         }
       ],
-      "bytes": 1819685
+      "bytes": 2443104
     },
     {
       "name": "discernment-nudge",
@@ -1012,7 +1117,7 @@
     {
       "name": "docx",
       "category": "official-zh",
-      "description": "全面的文档创建、编辑和分析功能，支持修订追踪、批注、格式保留和文本提取。当 Claude 需要处理专业文档（.docx 文件）时使用：(1) 创建新文档，(2) 修改或编辑内容，(3) 处理修订追踪，(4) 添加批注，或其他任何文档任务",
+      "description": "在用户需要创建、读取、编辑或处理 Word 文档（.docx）或模板（.dotx）时使用。触发情形包括提到 Word、.docx 或 .dotx，要求交付带目录、标题、页码或信头的正式文档，以及提取或重排内容、插入或替换图片、查找替换、编辑修订或批注。用户要求交付 Word 版报告、备忘录、信函或模板时也适用。PDF、电子表格、Google Docs 和与文档生成无关的编程任务使用各自的技能。",
       "path": "skills/official-zh/docx",
       "source": "LeastBit/Anthropics_skills_zh-CN",
       "sourceRef": "main",
@@ -1021,306 +1126,316 @@
       "files": [
         {
           "path": "LICENSE.txt",
-          "size": 1467,
+          "size": 11357,
           "sha256": null
         },
         {
           "path": "SKILL.md",
-          "size": 9480,
-          "sha256": "5b8513111c730c5fb0c8dea66588f283b9ced3fed682841f968b54195d6305ec"
+          "size": 6714,
+          "sha256": "42664262add55f98489b5625547b6729ff094942e06f7dbb4da81f6a88a0ecfa"
         },
         {
-          "path": "docx-js.md",
-          "size": 16669,
+          "path": "scripts/__init__.py",
+          "size": 0,
           "sha256": null
         },
         {
-          "path": "ooxml.md",
-          "size": 22890,
+          "path": "scripts/accept_changes.py",
+          "size": 4065,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "path": "scripts/comment.py",
+          "size": 14164,
+          "sha256": null
+        },
+        {
+          "path": "scripts/merge_runs.py",
+          "size": 9421,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/__init__.py",
+          "size": 4040,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/pptx_chart.py",
+          "size": 10007,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/pptx_slide.py",
+          "size": 3567,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/pptx_theme.py",
+          "size": 3590,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
           "size": 74984,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
           "size": 6956,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
           "size": 51302,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
           "size": 624,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
           "size": 152039,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
           "size": 1231,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
           "size": 8862,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
           "size": 14795,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
           "size": 83612,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
           "size": 1269,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
           "size": 7328,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
           "size": 6382,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
           "size": 1248,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
           "size": 880,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
           "size": 2608,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
           "size": 3507,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
           "size": 7507,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
           "size": 23313,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
           "size": 1367,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
           "size": 242277,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
           "size": 26148,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
           "size": 25279,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
           "size": 535,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
           "size": 5712,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
           "size": 4010,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
           "size": 171367,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
           "size": 4646,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
           "size": 1963,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
           "size": 2515,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
           "size": 2856,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
           "size": 1344,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/mce/mc.xsd",
+          "path": "scripts/office/schemas/mce/mc.xsd",
           "size": 3127,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/microsoft/wml-2010.xsd",
+          "path": "scripts/office/schemas/microsoft/wml-2010.xsd",
           "size": 26549,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/microsoft/wml-2012.xsd",
+          "path": "scripts/office/schemas/microsoft/wml-2012.xsd",
           "size": 3745,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/microsoft/wml-2018.xsd",
+          "path": "scripts/office/schemas/microsoft/wml-2018.xsd",
           "size": 901,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/microsoft/wml-cex-2018.xsd",
+          "path": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
           "size": 1778,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/microsoft/wml-cid-2016.xsd",
+          "path": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
           "size": 1002,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "path": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
           "size": 600,
           "sha256": null
         },
         {
-          "path": "ooxml/schemas/microsoft/wml-symex-2015.xsd",
+          "path": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
           "size": 745,
           "sha256": null
         },
         {
-          "path": "ooxml/scripts/pack.py",
-          "size": 5510,
+          "path": "scripts/office/soffice.py",
+          "size": 9223,
           "sha256": null
         },
         {
-          "path": "ooxml/scripts/unpack.py",
-          "size": 1055,
+          "path": "scripts/office/validate.py",
+          "size": 7798,
           "sha256": null
         },
         {
-          "path": "ooxml/scripts/validate.py",
-          "size": 1949,
+          "path": "scripts/office/validators/__init__.py",
+          "size": 396,
           "sha256": null
         },
         {
-          "path": "ooxml/scripts/validation/__init__.py",
-          "size": 330,
+          "path": "scripts/office/validators/base.py",
+          "size": 34357,
           "sha256": null
         },
         {
-          "path": "ooxml/scripts/validation/base.py",
-          "size": 39287,
+          "path": "scripts/office/validators/docx.py",
+          "size": 19758,
           "sha256": null
         },
         {
-          "path": "ooxml/scripts/validation/docx.py",
-          "size": 9816,
+          "path": "scripts/office/validators/pptx.py",
+          "size": 21225,
           "sha256": null
         },
         {
-          "path": "ooxml/scripts/validation/pptx.py",
-          "size": 12235,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/scripts/validation/redlining.py",
-          "size": 10899,
-          "sha256": null
-        },
-        {
-          "path": "scripts/__init__.py",
-          "size": 69,
-          "sha256": null
-        },
-        {
-          "path": "scripts/document.py",
-          "size": 50156,
+          "path": "scripts/office/validators/redlining.py",
+          "size": 19098,
           "sha256": null
         },
         {
           "path": "scripts/templates/comments.xml",
-          "size": 2635,
+          "size": 2603,
           "sha256": null
         },
         {
           "path": "scripts/templates/commentsExtended.xml",
-          "size": 2643,
+          "size": 2611,
           "sha256": null
         },
         {
           "path": "scripts/templates/commentsExtensible.xml",
-          "size": 2739,
+          "size": 2707,
           "sha256": null
         },
         {
           "path": "scripts/templates/commentsIds.xml",
-          "size": 2651,
+          "size": 2619,
           "sha256": null
         },
         {
           "path": "scripts/templates/people.xml",
-          "size": 147,
-          "sha256": null
-        },
-        {
-          "path": "scripts/utilities.py",
-          "size": 13483,
+          "size": 115,
           "sha256": null
         }
       ],
-      "bytes": 1183023
+      "bytes": 1166348
     },
     {
       "name": "frontend-design",
       "category": "official-zh",
-      "description": "创建独特的、生产级别的高质量前端界面。当用户要求构建网页组件、页面、作品、海报或应用程序时使用此技能（例如网站、落地页、仪表盘、React 组件、HTML/CSS 布局，或对任何网页 UI 进行样式美化）。生成富有创意、精致的代码和 UI 设计，避免千篇一律的 AI 审美。",
+      "description": "为新建界面或改版提供有明确视觉取舍的设计指导，帮助确定美术方向、排版和适合项目本身的表现方式。",
       "path": "skills/official-zh/frontend-design",
       "source": "LeastBit/Anthropics_skills_zh-CN",
       "sourceRef": "main",
@@ -1334,11 +1449,11 @@
         },
         {
           "path": "SKILL.md",
-          "size": 4117,
-          "sha256": "c39990187d9deba9cbb0def42b8eb74175e6604b474720db619a236ebd2a3561"
+          "size": 5300,
+          "sha256": "49e6925f774da2327eacef774951ae7aea302137b4dc3c0bd945fee1d94e9e55"
         }
       ],
-      "bytes": 14291
+      "bytes": 15474
     },
     {
       "name": "internal-comms",
@@ -1366,7 +1481,7 @@
     {
       "name": "mcp-builder",
       "category": "official-zh",
-      "description": "构建高质量 MCP（模型上下文协议）服务器的指南，使 LLM 能够通过精心设计的工具与外部服务交互。在使用 Python (FastMCP) 或 Node/TypeScript (MCP SDK) 构建 MCP 服务器以集成外部 API 或服务时使用。",
+      "description": "指导开发优质 MCP（Model Context Protocol）服务器，通过设计得当的工具让 LLM 与外部服务交互。需要在 Python（FastMCP）或 Node.js／TypeScript（MCP SDK）中接入外部 API 或服务时使用。",
       "path": "skills/official-zh/mcp-builder",
       "source": "LeastBit/Anthropics_skills_zh-CN",
       "sourceRef": "main",
@@ -1375,13 +1490,13 @@
       "files": [
         {
           "path": "LICENSE.txt",
-          "size": 11357,
+          "size": 11345,
           "sha256": null
         },
         {
           "path": "SKILL.md",
-          "size": 8333,
-          "sha256": "b4e2c6ae2d4e2053d7e3d01a00c75b92dfbaeb9badafdf2be0f9134314379ff6"
+          "size": 5314,
+          "sha256": "615b0206ad0f4a679ba9c9a29a65bac981203656cb0c54f774bc6a131e836360"
         },
         {
           "path": "reference/evaluation.md",
@@ -1390,12 +1505,17 @@
         },
         {
           "path": "reference/mcp_best_practices.md",
-          "size": 6612,
+          "size": 6706,
           "sha256": null
         },
         {
           "path": "reference/node_mcp_server.md",
-          "size": 27253,
+          "size": 27626,
+          "sha256": null
+        },
+        {
+          "path": "reference/node_mcp_server_v2.md",
+          "size": 30640,
           "sha256": null
         },
         {
@@ -1424,12 +1544,12 @@
           "sha256": null
         }
       ],
-      "bytes": 114913
+      "bytes": 142989
     },
     {
       "name": "pdf",
       "category": "official-zh",
-      "description": "全面的 PDF 操作工具包，用于提取文本和表格、创建新 PDF、合并/拆分文档以及处理表单。当 Claude 需要填写 PDF 表单或以编程方式大规模处理、生成或分析 PDF 文档时使用。",
+      "description": "用户提及 .pdf 文件或需要生成、处理 PDF 时使用。适用于阅读和提取文本或表格、合并和拆分文件、旋转页面、添加水印、创建 PDF、填写表单、加密或解密、导出图片，以及用 OCR 将扫描件转换为可搜索的文档。",
       "path": "skills/official-zh/pdf",
       "source": "LeastBit/Anthropics_skills_zh-CN",
       "sourceRef": "main",
@@ -1437,369 +1557,76 @@
       "license": "see upstream",
       "files": [
         {
+          "path": "FORMS.md",
+          "size": 8009,
+          "sha256": null
+        },
+        {
           "path": "LICENSE.txt",
-          "size": 1467,
+          "size": 11357,
+          "sha256": null
+        },
+        {
+          "path": "REFERENCE.md",
+          "size": 16388,
           "sha256": null
         },
         {
           "path": "SKILL.md",
-          "size": 7017,
-          "sha256": "f3b58911fee0703d516c6c91b2246bc71dcb0f35dd9e7c7fa47815868d337f3a"
-        },
-        {
-          "path": "forms.md",
-          "size": 8716,
-          "sha256": null
-        },
-        {
-          "path": "reference.md",
-          "size": 16134,
-          "sha256": null
+          "size": 7827,
+          "sha256": "63671a203115406fc701d6fed70c77cfaf86749e800e9637d12b701ec1b69849"
         },
         {
           "path": "scripts/check_bounding_boxes.py",
-          "size": 3042,
-          "sha256": null
-        },
-        {
-          "path": "scripts/check_bounding_boxes_test.py",
-          "size": 8520,
+          "size": 2802,
           "sha256": null
         },
         {
           "path": "scripts/check_fillable_fields.py",
-          "size": 365,
+          "size": 322,
           "sha256": null
         },
         {
           "path": "scripts/convert_pdf_to_images.py",
-          "size": 1139,
+          "size": 1084,
           "sha256": null
         },
         {
           "path": "scripts/create_validation_image.py",
-          "size": 1555,
+          "size": 1312,
           "sha256": null
         },
         {
           "path": "scripts/extract_form_field_info.py",
-          "size": 6060,
+          "size": 4319,
+          "sha256": null
+        },
+        {
+          "path": "scripts/extract_form_structure.py",
+          "size": 3960,
           "sha256": null
         },
         {
           "path": "scripts/fill_fillable_fields.py",
-          "size": 4771,
+          "size": 3862,
           "sha256": null
         },
         {
           "path": "scripts/fill_pdf_form_with_annotations.py",
-          "size": 3500,
+          "size": 3236,
           "sha256": null
         }
       ],
-      "bytes": 62286
+      "bytes": 64478
     },
     {
       "name": "pptx",
       "category": "official-zh",
-      "description": "演示文稿创建、编辑和分析。当 Claude 需要处理演示文稿（.pptx 文件）时使用，包括：(1) 创建新演示文稿，(2) 修改或编辑内容，(3) 处理版式，(4) 添加批注或演讲者备注，或其他任何演示文稿任务",
+      "description": "凡涉及 .pptx 或 .potx 文件均使用本技能，无论文件用作输入还是输出。适用于制作幻灯片、路演稿和演示文稿，读取或提取内容，编辑、合并、拆分文件，以及使用模板、版式、演讲者备注和批注。即使提取的内容随后用于邮件或摘要，仍应使用本技能。用户提及 deck、slides、presentation、幻灯片、演示文稿或相应文件名时启用。",
       "path": "skills/official-zh/pptx",
       "source": "LeastBit/Anthropics_skills_zh-CN",
       "sourceRef": "main",
       "sourceUrl": "https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/pptx",
-      "license": "see upstream",
-      "files": [
-        {
-          "path": "LICENSE.txt",
-          "size": 1467,
-          "sha256": null
-        },
-        {
-          "path": "SKILL.md",
-          "size": 24311,
-          "sha256": "51a0b1509a6b9a877c206ee0dae8f0cfb7780f54d4a2a1d2d8c91b607cf2f359"
-        },
-        {
-          "path": "html2pptx.md",
-          "size": 19950,
-          "sha256": null
-        },
-        {
-          "path": "ooxml.md",
-          "size": 10258,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
-          "size": 74984,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
-          "size": 6956,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
-          "size": 51302,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
-          "size": 624,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
-          "size": 152039,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
-          "size": 1231,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
-          "size": 8862,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
-          "size": 14795,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/pml.xsd",
-          "size": 83612,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
-          "size": 1269,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
-          "size": 7328,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
-          "size": 6382,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
-          "size": 1248,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
-          "size": 880,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
-          "size": 2608,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
-          "size": 3507,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
-          "size": 7507,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
-          "size": 23313,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
-          "size": 1367,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/sml.xsd",
-          "size": 242277,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
-          "size": 26148,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
-          "size": 25279,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
-          "size": 535,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
-          "size": 5712,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
-          "size": 4010,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/wml.xsd",
-          "size": 171367,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ISO-IEC29500-4_2016/xml.xsd",
-          "size": 4646,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
-          "size": 1963,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
-          "size": 2515,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ecma/fouth-edition/opc-digSig.xsd",
-          "size": 2856,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/ecma/fouth-edition/opc-relationships.xsd",
-          "size": 1344,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/mce/mc.xsd",
-          "size": 3127,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/microsoft/wml-2010.xsd",
-          "size": 26549,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/microsoft/wml-2012.xsd",
-          "size": 3745,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/microsoft/wml-2018.xsd",
-          "size": 901,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/microsoft/wml-cex-2018.xsd",
-          "size": 1778,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/microsoft/wml-cid-2016.xsd",
-          "size": 1002,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/microsoft/wml-sdtdatahash-2020.xsd",
-          "size": 600,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/schemas/microsoft/wml-symex-2015.xsd",
-          "size": 745,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/scripts/pack.py",
-          "size": 5596,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/scripts/unpack.py",
-          "size": 1037,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/scripts/validate.py",
-          "size": 1959,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/scripts/validation/__init__.py",
-          "size": 336,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/scripts/validation/base.py",
-          "size": 39892,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/scripts/validation/docx.py",
-          "size": 9996,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/scripts/validation/pptx.py",
-          "size": 12327,
-          "sha256": null
-        },
-        {
-          "path": "ooxml/scripts/validation/redlining.py",
-          "size": 11179,
-          "sha256": null
-        },
-        {
-          "path": "scripts/html2pptx.js",
-          "size": 37572,
-          "sha256": null
-        },
-        {
-          "path": "scripts/inventory.py",
-          "size": 38126,
-          "sha256": null
-        },
-        {
-          "path": "scripts/rearrange.py",
-          "size": 8514,
-          "sha256": null
-        },
-        {
-          "path": "scripts/replace.py",
-          "size": 13594,
-          "sha256": null
-        },
-        {
-          "path": "scripts/thumbnail.py",
-          "size": 15484,
-          "sha256": null
-        }
-      ],
-      "bytes": 1228511
-    },
-    {
-      "name": "skill-creator",
-      "category": "official-zh",
-      "description": "创建高效技能的指南。当用户想要创建新技能（或更新现有技能）以扩展 Claude 的能力，包括专业知识、工作流程或工具集成时，应使用此技能。",
-      "path": "skills/official-zh/skill-creator",
-      "source": "LeastBit/Anthropics_skills_zh-CN",
-      "sourceRef": "main",
-      "sourceUrl": "https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/skill-creator",
       "license": "see upstream",
       "files": [
         {
@@ -1809,36 +1636,394 @@
         },
         {
           "path": "SKILL.md",
-          "size": 16074,
-          "sha256": "dc96a832ef4bed242a65a4f49113ca18113687bc8856d1ff649faa0b8a9dd46a"
+          "size": 18328,
+          "sha256": "2bde392619fbae1cf3e2984056d55483fcd7be5a42d2bd762c05594790a7d005"
         },
         {
-          "path": "references/output-patterns.md",
-          "size": 1577,
+          "path": "scripts/__init__.py",
+          "size": 0,
           "sha256": null
         },
         {
-          "path": "references/workflows.md",
-          "size": 795,
+          "path": "scripts/add_slide.py",
+          "size": 18920,
           "sha256": null
         },
         {
-          "path": "scripts/init_skill.py",
-          "size": 10132,
+          "path": "scripts/apply_theme.js",
+          "size": 7732,
+          "sha256": null
+        },
+        {
+          "path": "scripts/clean.py",
+          "size": 10516,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/__init__.py",
+          "size": 4040,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/pptx_chart.py",
+          "size": 10007,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/pptx_slide.py",
+          "size": 3567,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/pptx_theme.py",
+          "size": 3590,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "size": 74984,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "size": 6956,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "size": 51302,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "size": 624,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "size": 152039,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "size": 1231,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "size": 8862,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "size": 14795,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "size": 83612,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "size": 1269,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "size": 7328,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "size": 6382,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "size": 1248,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "size": 880,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "size": 2608,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "size": 3507,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "size": 7507,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "size": 23313,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "size": 1367,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "size": 242277,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "size": 26148,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "size": 25279,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "size": 535,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "size": 5712,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "size": 4010,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "size": 171367,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "size": 4646,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "size": 1963,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "size": 2515,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "size": 2856,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "size": 1344,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/mce/mc.xsd",
+          "size": 3127,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-2010.xsd",
+          "size": 26549,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-2012.xsd",
+          "size": 3745,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-2018.xsd",
+          "size": 901,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "size": 1778,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "size": 1002,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "size": 600,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "size": 745,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/soffice.py",
+          "size": 9223,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validate.py",
+          "size": 7814,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validators/__init__.py",
+          "size": 396,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validators/base.py",
+          "size": 34348,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validators/docx.py",
+          "size": 19746,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validators/pptx.py",
+          "size": 21186,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validators/redlining.py",
+          "size": 19098,
+          "sha256": null
+        },
+        {
+          "path": "scripts/slide_text.py",
+          "size": 4580,
+          "sha256": null
+        },
+        {
+          "path": "scripts/thumbnail.py",
+          "size": 9878,
+          "sha256": null
+        }
+      ],
+      "bytes": 1191239
+    },
+    {
+      "name": "skill-creator",
+      "category": "official-zh",
+      "description": "创建新技能、改进已有技能并评估表现。适用于起草、编辑和优化 Skill，运行 eval，比较不同配置的成绩及方差，以及调整 description 以提高触发准确率。",
+      "path": "skills/official-zh/skill-creator",
+      "source": "LeastBit/Anthropics_skills_zh-CN",
+      "sourceRef": "main",
+      "sourceUrl": "https://github.com/LeastBit/Anthropics_skills_zh-CN/tree/main/skills/skill-creator",
+      "license": "see upstream",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 11345,
+          "sha256": null
+        },
+        {
+          "path": "SKILL.md",
+          "size": 13058,
+          "sha256": "ff819820238e8d20b5eb9dab3d5986d95d2f58994e8b4e0df4f9678d5f571872"
+        },
+        {
+          "path": "agents/analyzer.md",
+          "size": 5362,
+          "sha256": null
+        },
+        {
+          "path": "agents/comparator.md",
+          "size": 4102,
+          "sha256": null
+        },
+        {
+          "path": "agents/grader.md",
+          "size": 4603,
+          "sha256": null
+        },
+        {
+          "path": "assets/eval_review.html",
+          "size": 7121,
+          "sha256": null
+        },
+        {
+          "path": "eval-viewer/generate_review.py",
+          "size": 16511,
+          "sha256": null
+        },
+        {
+          "path": "eval-viewer/viewer.html",
+          "size": 45135,
+          "sha256": null
+        },
+        {
+          "path": "references/schemas.md",
+          "size": 10581,
+          "sha256": null
+        },
+        {
+          "path": "scripts/__init__.py",
+          "size": 0,
+          "sha256": null
+        },
+        {
+          "path": "scripts/aggregate_benchmark.py",
+          "size": 14495,
+          "sha256": null
+        },
+        {
+          "path": "scripts/generate_report.py",
+          "size": 12930,
+          "sha256": null
+        },
+        {
+          "path": "scripts/improve_description.py",
+          "size": 11206,
           "sha256": null
         },
         {
           "path": "scripts/package_skill.py",
-          "size": 3256,
+          "size": 4280,
           "sha256": null
         },
         {
           "path": "scripts/quick_validate.py",
-          "size": 3543,
+          "size": 4037,
+          "sha256": null
+        },
+        {
+          "path": "scripts/run_eval.py",
+          "size": 11584,
+          "sha256": null
+        },
+        {
+          "path": "scripts/run_loop.py",
+          "size": 13786,
+          "sha256": null
+        },
+        {
+          "path": "scripts/utils.py",
+          "size": 1721,
           "sha256": null
         }
       ],
-      "bytes": 46734
+      "bytes": 191857
     },
     {
       "name": "slack-gif-creator",
@@ -1857,8 +2042,8 @@
         },
         {
           "path": "SKILL.md",
-          "size": 7684,
-          "sha256": "2c89f32047ed8efed54445167e5fec1d6edbec281e7b060abc2a70a1b02fd7ad"
+          "size": 7799,
+          "sha256": "e7bda18f91c95f9470c0bad132284fd6244f4a08c335c0dafdb43caaaaec579f"
         },
         {
           "path": "core/easing.py",
@@ -1867,7 +2052,7 @@
         },
         {
           "path": "core/frame_composer.py",
-          "size": 4573,
+          "size": 4639,
           "sha256": null
         },
         {
@@ -1886,7 +2071,7 @@
           "sha256": null
         }
       ],
-      "bytes": 43650
+      "bytes": 43831
     },
     {
       "name": "theme-factory",
@@ -1900,7 +2085,7 @@
       "files": [
         {
           "path": "LICENSE.txt",
-          "size": 11357,
+          "size": 11345,
           "sha256": null
         },
         {
@@ -1959,7 +2144,7 @@
           "sha256": null
         }
       ],
-      "bytes": 18906
+      "bytes": 18894
     },
     {
       "name": "web-artifacts-builder",
@@ -2016,16 +2201,16 @@
         },
         {
           "path": "scripts/with_server.py",
-          "size": 3819,
+          "size": 3887,
           "sha256": null
         }
       ],
-      "bytes": 19018
+      "bytes": 19086
     },
     {
       "name": "xlsx",
       "category": "official-zh",
-      "description": "全面的电子表格创建、编辑和分析功能，支持公式、格式化、数据分析和可视化。当 Claude 需要处理电子表格（.xlsx、.xlsm、.csv、.tsv 等）时使用，包括：(1) 创建带有公式和格式的新电子表格，(2) 读取或分析数据，(3) 修改现有电子表格同时保留公式，(4) 电子表格中的数据分析和可视化，或 (5) 重新计算公式",
+      "description": "当电子表格是主要输入或交付物时使用。适用于打开、读取、编辑或修复 .xlsx、.xlsm、.xltx、.csv 或 .tsv 文件，例如增列、写公式、调整格式、制作图表或清洗杂乱数据，也适用于新建表格及转换表格文件格式。用户提到文件名或路径并要求处理或生成该文件时应启用。整理错行、错位表头和无效数据并交付规整表格也适用。主要交付物须为电子表格文件。Word 文档、HTML 报告、独立 Python 脚本、数据库流程或 Google Sheets API 集成使用各自的工作流。",
       "path": "skills/official-zh/xlsx",
       "source": "LeastBit/Anthropics_skills_zh-CN",
       "sourceRef": "main",
@@ -2034,21 +2219,271 @@
       "files": [
         {
           "path": "LICENSE.txt",
-          "size": 1467,
+          "size": 11357,
           "sha256": null
         },
         {
           "path": "SKILL.md",
-          "size": 10193,
-          "sha256": "30b178251983cf9efe17c09d39e4eed9d60f42353bfb0ab963c72e9386093678"
+          "size": 8302,
+          "sha256": "3fc5fe00796d624f0aa624003a7ea71a491a8f710c6b411486676b985cdf9af8"
         },
         {
-          "path": "recalc.py",
-          "size": 6238,
+          "path": "scripts/office/helpers/__init__.py",
+          "size": 4040,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/pptx_chart.py",
+          "size": 10007,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/pptx_slide.py",
+          "size": 3567,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/helpers/pptx_theme.py",
+          "size": 3590,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "size": 74984,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "size": 6956,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "size": 51302,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "size": 624,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "size": 152039,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "size": 1231,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "size": 8862,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "size": 14795,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "size": 83612,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "size": 1269,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "size": 7328,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "size": 6382,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "size": 1248,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "size": 880,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "size": 2608,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "size": 3507,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "size": 7507,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "size": 23313,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "size": 1367,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "size": 242277,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "size": 26148,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "size": 25279,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "size": 535,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "size": 5712,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "size": 4010,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "size": 171367,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "size": 4646,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "size": 1963,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "size": 2515,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "size": 2856,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "size": 1344,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/mce/mc.xsd",
+          "size": 3127,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-2010.xsd",
+          "size": 26549,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-2012.xsd",
+          "size": 3745,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-2018.xsd",
+          "size": 901,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "size": 1778,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "size": 1002,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "size": 600,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "size": 745,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/soffice.py",
+          "size": 9223,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validate.py",
+          "size": 7793,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validators/__init__.py",
+          "size": 396,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validators/base.py",
+          "size": 34348,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validators/docx.py",
+          "size": 19761,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validators/pptx.py",
+          "size": 21186,
+          "sha256": null
+        },
+        {
+          "path": "scripts/office/validators/redlining.py",
+          "size": 19098,
+          "sha256": null
+        },
+        {
+          "path": "scripts/recalc.py",
+          "size": 34203,
           "sha256": null
         }
       ],
-      "bytes": 17898
+      "bytes": 1163784
     },
     {
       "name": "adaptive-quality-gate",
@@ -5062,6 +5497,11 @@
       "reason": "nested test/fixture path"
     },
     {
+      "source": "LeastBit/Anthropics_skills_zh-CN",
+      "path": "skills/academy-guide",
+      "reason": "duplicate skill name \"academy-guide\" already provided by anthropics/skills"
+    },
+    {
       "source": "anthropics/skills",
       "path": "skills/official/algorithmic-art",
       "reason": "superseded by LeastBit/Anthropics_skills_zh-CN (overrides)"
@@ -5075,6 +5515,16 @@
       "source": "anthropics/skills",
       "path": "skills/official/canvas-design",
       "reason": "superseded by LeastBit/Anthropics_skills_zh-CN (overrides)"
+    },
+    {
+      "source": "LeastBit/Anthropics_skills_zh-CN",
+      "path": "skills/claude-api",
+      "reason": "duplicate skill name \"claude-api\" already provided by anthropics/skills"
+    },
+    {
+      "source": "LeastBit/Anthropics_skills_zh-CN",
+      "path": "skills/discernment-nudge",
+      "reason": "duplicate skill name \"discernment-nudge\" already provided by anthropics/skills"
     },
     {
       "source": "anthropics/skills",
