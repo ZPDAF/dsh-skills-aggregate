@@ -3,7 +3,7 @@
 Auto-generated catalogue of the skills published by this repository. Do not edit
 by hand — `scripts/build.mjs` rewrites it on every build.
 
-- Generated: `2026-12-07T13:11:19.526Z`
+- Generated: `2026-12-14T19:00:39.171Z`
 - Skills: **72** (panel limit 500)
 - Payload: **19.64 MiB** / 32 MiB panel cap
 
